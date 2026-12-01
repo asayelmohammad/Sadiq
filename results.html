@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>نتائج تحليل العقد | صادق SADIQ</title>
+
+    <meta
+      name="description"
+      content="اطلع على نتائج تحليل عقدك والحقوق والالتزامات والملاحظات القانونية."
+    />
+
+    <link rel="stylesheet" href="css/results.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">⚖</span>
+          <span>صادق <span class="logo-en">SADIQ</span></span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">الرئيسية</a>
+          <a href="contracts.html">دليل العقود</a>
+          <a href="analysis.html">راجع عقدك</a>
+          <a href="about.html">عن صادق</a>
+          <a href="contact.html">تواصل معنا</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Page Heading -->
+      <section class="results-heading">
+        <div class="container">
+          <span class="heading-label">تقرير المراجعة الذكية</span>
+
+          <h1>نتائج تحليل العقد</h1>
+
+          <p>
+            اطلع على تفاصيل عقدك والحقوق والالتزامات والملاحظات التي تستحق
+            انتباهك.
+          </p>
+
+          <div class="breadcrumb">
+            <a href="index.html">الرئيسية</a>
+            <span>/</span>
+            <a href="analysis.html">تحليل العقد</a>
+            <span>/</span>
+            <span>النتائج</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Demo Notice -->
+      <section class="container demo-notice" id="demoNotice">
+        <span class="notice-icon">ⓘ</span>
+
+        <p>
+          هذه نتائج توضيحية لعرض تصميم التقرير. ستظهر نتائج عقدك الفعلية بعد ربط
+          خدمة استخراج النصوص والذكاء الاصطناعي.
+        </p>
+      </section>
+
+      <!-- Results Content -->
+      <section class="results-section">
+        <div class="container">
+          <!-- Report Header -->
+          <div class="report-header">
+            <div>
+              <span class="report-label">تقرير صادق الشامل</span>
+
+              <h2>مراجعة العقد</h2>
+
+              <p>تقرير يساعدك على فهم تفاصيل العقد قبل اتخاذ قرار التوقيع.</p>
+            </div>
+
+            <div class="report-actions">
+              <button class="action-button print-button" id="printButton">
+                🖨️ طباعة التقرير
+              </button>
+
+              <a href="analysis.html" class="action-button back-button">
+                + تحليل عقد آخر
+              </a>
+            </div>
+          </div>
+
+          <!-- Contract Summary -->
+          <div class="summary-card">
+            <div class="section-title">
+              <span class="title-icon">📄</span>
+
+              <div>
+                <h3>ملخص العقد</h3>
+                <p>المعلومات الأساسية للمستند</p>
+              </div>
+            </div>
+
+            <div class="summary-grid">
+              <div class="summary-item">
+                <span>نوع العقد</span>
+                <strong id="summaryType">عقد عمل</strong>
+              </div>
+
+              <div class="summary-item">
+                <span>أطراف العقد</span>
+                <strong id="summaryParties">صاحب العمل والموظف</strong>
+              </div>
+
+              <div class="summary-item">
+                <span>مدة العقد</span>
+                <strong id="summaryDuration">سنة واحدة</strong>
+              </div>
+
+              <div class="summary-item">
+                <span>القيمة المالية</span>
+                <strong id="summaryValue">غير محددة في النموذج</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Analysis Overview -->
+          <div class="overview-card">
+            <div class="section-title">
+              <span class="title-icon">📊</span>
+
+              <div>
+                <h3>نظرة عامة على المراجعة</h3>
+                <p>تصنيف الملاحظات المستخرجة من العقد</p>
+              </div>
+            </div>
+
+            <div class="overview-grid">
+              <div class="overview-item">
+                <div class="overview-icon green">✓</div>
+                <strong id="clearCount">1</strong>
+                <span>ملاحظات واضحة</span>
+              </div>
+
+              <div class="overview-item">
+                <div class="overview-icon yellow">!</div>
+                <strong id="clarifyCount">2</strong>
+                <span>تحتاج إلى توضيح</span>
+              </div>
+
+              <div class="overview-item">
+                <div class="overview-icon red">+</div>
+                <strong id="addCount">1</strong>
+                <span>بنود مقترحة للإضافة</span>
+              </div>
+
+              <div class="overview-item">
+                <div class="overview-icon orange">⚠</div>
+                <strong id="importantCount">1</strong>
+                <span>ملاحظات مهمة</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Detailed Analysis -->
+          <div class="details-section">
+            <div class="section-title">
+              <span class="title-icon">⚖️</span>
+
+              <div>
+                <h3>التحليل الشامل للعقد</h3>
+                <p>مراجعة البنود من مختلف الجوانب</p>
+              </div>
+            </div>
+
+            <!-- 1. Rights -->
+            <div class="analysis-category">
+              <div class="category-heading">
+                <span class="category-icon">⚖️</span>
+                <div>
+                  <h3>الحقوق والالتزامات</h3>
+                  <p>حقوق كل طرف والواجبات المطلوبة منه.</p>
+                </div>
+              </div>
+
+              <div class="category-content" id="rightsContent"></div>
+            </div>
+
+            <!-- 2. Penalties -->
+            <div class="analysis-category">
+              <div class="category-heading">
+                <span class="category-icon">⚠️</span>
+                <div>
+                  <h3>الشروط الجزائية</h3>
+                  <p>الغرامات والتعويضات والجزاءات المحتملة.</p>
+                </div>
+              </div>
+
+              <div class="category-content" id="penaltiesContent"></div>
+            </div>
+
+            <!-- 3. Gaps -->
+            <div class="analysis-category">
+              <div class="category-heading">
+                <span class="category-icon">🔍</span>
+                <div>
+                  <h3>الثغرات والنواقص</h3>
+                  <p>البنود الغامضة أو الناقصة أو المتعارضة.</p>
+                </div>
+              </div>
+
+              <div class="category-content" id="gapsContent"></div>
+            </div>
+
+            <!-- 4. Financial -->
+            <div class="analysis-category">
+              <div class="category-heading">
+                <span class="category-icon">💰</span>
+                <div>
+                  <h3>الالتزامات المالية</h3>
+                  <p>الدفعات والمبالغ المالية الإضافية.</p>
+                </div>
+              </div>
+
+              <div class="category-content" id="financialContent"></div>
+            </div>
+
+            <!-- 5. Duration -->
+            <div class="analysis-category">
+              <div class="category-heading">
+                <span class="category-icon">📅</span>
+                <div>
+                  <h3>مدة العقد والتجديد</h3>
+                  <p>تاريخ البداية والنهاية والتجديد والإشعار.</p>
+                </div>
+              </div>
+
+              <div class="category-content" id="durationContent"></div>
+            </div>
+
+            <!-- 6. Termination -->
+            <div class="analysis-category">
+              <div class="category-heading">
+                <span class="category-icon">📑</span>
+                <div>
+                  <h3>الإنهاء والفسخ</h3>
+                  <p>شروط إنهاء العقد والآثار المترتبة عليه.</p>
+                </div>
+              </div>
+
+              <div class="category-content" id="terminationContent"></div>
+            </div>
+
+            <!-- 7. Responsibilities -->
+            <div class="analysis-category">
+              <div class="category-heading">
+                <span class="category-icon">👥</span>
+                <div>
+                  <h3>مسؤوليات الأطراف</h3>
+                  <p>تحديد مسؤولية كل طرف عن تنفيذ الشروط.</p>
+                </div>
+              </div>
+
+              <div class="category-content" id="responsibilitiesContent"></div>
+            </div>
+
+            <!-- 8. Legal Review -->
+            <div class="analysis-category">
+              <div class="category-heading">
+                <span class="category-icon">🛡️</span>
+                <div>
+                  <h3>المراجعة النظامية</h3>
+                  <p>مقارنة البنود بالأنظمة السعودية ذات الصلة.</p>
+                </div>
+              </div>
+
+              <div class="category-content" id="legalContent"></div>
+            </div>
+          </div>
+
+          <!-- Recommendations -->
+          <div class="recommendations-card">
+            <div class="section-title">
+              <span class="title-icon">💡</span>
+
+              <div>
+                <h3>التوصيات النهائية</h3>
+                <p>أهم الأمور التي تستحق انتباهك قبل التوقيع.</p>
+              </div>
+            </div>
+
+            <ul id="recommendationsList"></ul>
+          </div>
+
+          <!-- Final Notice -->
+          <div class="final-notice">
+            <span>ⓘ</span>
+
+            <div>
+              <strong>تنويه قانوني</strong>
+
+              <p>
+                يقدم صادق معلومات توضيحية وتوعوية لمساعدة المستخدم على فهم
+                العقود. لا يُعد هذا التقرير استشارة قانونية ملزمة، وينبغي الرجوع
+                إلى محامٍ مختص للتحقق من المسائل القانونية المهمة.
+              </p>
+            </div>
+          </div>
+
+          <!-- Bottom Actions -->
+          <div class="bottom-actions">
+            <a href="analysis.html" class="btn-primary"> مراجعة عقد جديد ← </a>
+
+            <button type="button" class="btn-secondary" id="bottomPrintButton">
+              طباعة التقرير
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo footer-logo">
+            <span class="logo-icon">⚖</span>
+            <span>صادق <span class="logo-en">SADIQ</span></span>
+          </a>
+
+          <p>
+            منصة ذكية لتوضيح العقود ومساعدة المستخدم على فهم حقوقه والتزاماته.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3>روابط سريعة</h3>
+
+          <a href="index.html">الرئيسية</a>
+          <a href="contracts.html">دليل العقود</a>
+          <a href="analysis.html">راجع عقدك</a>
+        </div>
+
+        <div class="footer-links">
+          <h3>المساعدة</h3>
+
+          <a href="faq.html">الأسئلة الشائعة</a>
+          <a href="contact.html">تواصل معنا</a>
+          <a href="glossary.html">قاموس المصطلحات</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          جميع الحقوق محفوظة ©
+          <span id="currentYear"></span>
+          صادق SADIQ
+        </p>
+
+        <p>منصة توعوية وليست بديلاً عن الاستشارة القانونية.</p>
+      </div>
+    </footer>
+
+    <script src="js/results.js"></script>
+  </body>
+</html>

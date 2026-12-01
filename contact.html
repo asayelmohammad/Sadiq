@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تواصل معنا | صادق SADIQ</title>
+    <link rel="stylesheet" href="css/contact.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo"
+          ><span class="logo-icon">⚖</span
+          ><span>صادق <span class="logo-en">SADIQ</span></span></a
+        >
+        <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
+          ☰
+        </button>
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">الرئيسية</a>
+          <a href="contracts.html">دليل العقود</a>
+          <a href="analysis.html">راجع عقدك</a>
+          <a href="about.html">عن صادق</a>
+          <a href="contact.html" class="active">تواصل معنا</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">نحن هنا لمساعدتك</span>
+          <h1>تواصل معنا</h1>
+          <p>
+            نسعد باستقبال استفساراتك وملاحظاتك واقتراحاتك لتطوير تجربة صادق.
+          </p>
+          <div class="breadcrumb">
+            <a href="index.html">الرئيسية</a>
+            <span>/</span>
+            <span>تواصل معنا</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section">
+        <div class="container contact-grid">
+          <div class="contact-info">
+            <span class="section-label">ابقَ على تواصل</span>
+            <h2>كيف يمكننا مساعدتك؟</h2>
+            <p>
+              يمكنك إرسال استفسارك أو مشاركة ملاحظاتك من خلال النموذج، وسنعمل
+              على توفير قناة مناسبة للتواصل معك.
+            </p>
+
+            <div class="info-card">
+              <span>✉️</span>
+              <div>
+                <h3>البريد الإلكتروني</h3>
+                <p>سيتم إضافة البريد الرسمي للمنصة.</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <span>🕒</span>
+              <div>
+                <h3>أوقات التواصل</h3>
+                <p>يمكنك إرسال رسالتك في أي وقت من خلال النموذج.</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <span>💬</span>
+              <div>
+                <h3>الاستفسارات والاقتراحات</h3>
+                <p>نرحب بجميع ملاحظاتك حول خدمات المنصة وتجربتك.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <h2>أرسل لنا رسالة</h2>
+            <p class="form-description">يرجى تعبئة البيانات التالية.</p>
+
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="name">الاسم الكامل</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="اكتب اسمك"
+                  required
+                  maxlength="100"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">البريد الإلكتروني</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="example@email.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">موضوع الرسالة</label>
+                <select id="subject" name="subject" required>
+                  <option value="">اختر موضوع الرسالة</option>
+                  <option value="استفسار">استفسار عام</option>
+                  <option value="مشكلة تقنية">مشكلة تقنية</option>
+                  <option value="اقتراح">اقتراح أو تطوير</option>
+                  <option value="ملاحظة">ملاحظة حول المنصة</option>
+                  <option value="أخرى">موضوع آخر</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">الرسالة</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="6"
+                  maxlength="2000"
+                  placeholder="اكتب رسالتك هنا..."
+                  required
+                ></textarea>
+                <small><span id="charCount">0</span> / 2000 حرف</small>
+              </div>
+
+              <label class="privacy-check">
+                <input type="checkbox" id="contactConsent" required />
+                <span>أوافق على استخدام بيانات التواصل للرد على رسالتي.</span>
+              </label>
+
+              <button type="submit" class="submit-button" id="submitButton">
+                إرسال الرسالة ←
+              </button>
+
+              <div
+                id="formMessage"
+                class="form-message"
+                role="status"
+                aria-live="polite"
+              ></div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq-link">
+        <div class="container">
+          <h2>هل لديك سؤال متكرر؟</h2>
+          <p>قد تجد الإجابة التي تبحث عنها في صفحة الأسئلة الشائعة.</p>
+          <a href="faq.html">الانتقال إلى الأسئلة الشائعة ←</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo footer-logo"
+            ><span class="logo-icon">⚖</span
+            ><span>صادق <span class="logo-en">SADIQ</span></span></a
+          >
+          <p>
+            منصة ذكية لتوضيح العقود ومساعدة المستخدم على فهم حقوقه والتزاماته.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3>روابط سريعة</h3>
+          <a href="index.html">الرئيسية</a>
+          <a href="contracts.html">دليل العقود</a>
+          <a href="analysis.html">راجع عقدك</a>
+        </div>
+        <div class="footer-links">
+          <h3>المساعدة</h3>
+          <a href="faq.html">الأسئلة الشائعة</a>
+          <a href="about.html">عن صادق</a>
+          <a href="glossary.html">قاموس المصطلحات</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>جميع الحقوق محفوظة © <span id="currentYear"></span> صادق SADIQ</p>
+        <p>منصة توعوية وليست بديلاً عن الاستشارة القانونية.</p>
+      </div>
+    </footer>
+
+    <script src="js/contact.js"></script>
+  </body>
+</html>

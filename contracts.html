@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>دليل العقود | صادق SADIQ</title>
+    <link rel="stylesheet" href="css/contracts.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">⚖</span>
+          <span>صادق <span class="logo-en">SADIQ</span></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
+          ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">الرئيسية</a>
+          <a href="contracts.html" class="active">دليل العقود</a>
+          <a href="analysis.html">راجع عقدك</a>
+          <a href="about.html">عن صادق</a>
+          <a href="contact.html">تواصل معنا</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">المعرفة القانونية تبدأ من هنا</span>
+          <h1>دليل العقود</h1>
+          <p>
+            تعرّف على أنواع العقود وأهم بنودها وحقوقك والتزاماتك قبل التوقيع.
+          </p>
+          <div class="breadcrumb">
+            <a href="index.html">الرئيسية</a>
+            <span>/</span>
+            <span>دليل العقود</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="guide-section">
+        <div class="container">
+          <div class="section-heading">
+            <span>اكتشف أنواع العقود</span>
+            <h2>ما نوع العقد الذي تبحث عنه؟</h2>
+            <p>
+              اختر نوع العقد للاطلاع على تعريفه وأهم البنود التي ينبغي الانتباه
+              إليها.
+            </p>
+          </div>
+
+          <div class="search-box">
+            <span>⌕</span>
+            <input
+              type="search"
+              id="contractSearch"
+              placeholder="ابحث عن نوع العقد..."
+            />
+          </div>
+
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">
+              جميع العقود
+            </button>
+            <button class="filter-btn" data-filter="work">عقود العمل</button>
+            <button class="filter-btn" data-filter="property">
+              العقود العقارية
+            </button>
+            <button class="filter-btn" data-filter="business">
+              العقود التجارية
+            </button>
+            <button class="filter-btn" data-filter="services">
+              عقود الخدمات
+            </button>
+          </div>
+
+          <div class="contracts-grid" id="contractsGrid">
+            <article
+              class="contract-card"
+              data-category="work"
+              data-search="عقد عمل توظيف موظف شركة"
+            >
+              <div class="card-icon">💼</div>
+              <span class="card-category">عقود العمل</span>
+              <h3>عقد العمل</h3>
+              <p>
+                اتفاق ينظم العلاقة بين صاحب العمل والعامل، ويحدد الحقوق
+                والواجبات وشروط العمل.
+              </p>
+              <div class="card-details">
+                <strong>أهم البنود:</strong>
+                <ul>
+                  <li>المسمى الوظيفي والمهام.</li>
+                  <li>الأجر والمزايا.</li>
+                  <li>مدة العقد والإجازات.</li>
+                  <li>إنهاء العلاقة التعاقدية.</li>
+                </ul>
+              </div>
+              <button class="details-btn" data-contract="work">
+                عرض التفاصيل ←
+              </button>
+            </article>
+
+            <article
+              class="contract-card"
+              data-category="property"
+              data-search="عقد ايجار سكن عقار مستأجر مؤجر"
+            >
+              <div class="card-icon">🏠</div>
+              <span class="card-category">العقود العقارية</span>
+              <h3>عقد الإيجار</h3>
+              <p>
+                اتفاق يتيح للمستأجر الانتفاع بعقار أو منفعة مقابل أجرة متفق
+                عليها.
+              </p>
+              <div class="card-details">
+                <strong>أهم البنود:</strong>
+                <ul>
+                  <li>وصف العقار وموقعه.</li>
+                  <li>قيمة الإيجار ومواعيد الدفع.</li>
+                  <li>مدة الإيجار والتجديد.</li>
+                  <li>الصيانة والإخلاء.</li>
+                </ul>
+              </div>
+              <button class="details-btn" data-contract="rent">
+                عرض التفاصيل ←
+              </button>
+            </article>
+
+            <article
+              class="contract-card"
+              data-category="business"
+              data-search="عقد تجاري بيع شراء توريد"
+            >
+              <div class="card-icon">🏢</div>
+              <span class="card-category">العقود التجارية</span>
+              <h3>العقد التجاري</h3>
+              <p>
+                اتفاق ينظم التعاملات التجارية بين الأفراد أو المنشآت لتحقيق
+                التزامات متبادلة.
+              </p>
+              <div class="card-details">
+                <strong>أهم البنود:</strong>
+                <ul>
+                  <li>موضوع الاتفاق.</li>
+                  <li>الأسعار وآلية الدفع.</li>
+                  <li>التسليم والتنفيذ.</li>
+                  <li>التعويض وحل النزاعات.</li>
+                </ul>
+              </div>
+              <button class="details-btn" data-contract="commercial">
+                عرض التفاصيل ←
+              </button>
+            </article>
+
+            <article
+              class="contract-card"
+              data-category="services"
+              data-search="عقد خدمات استشارات صيانة تصميم"
+            >
+              <div class="card-icon">🛠️</div>
+              <span class="card-category">عقود الخدمات</span>
+              <h3>عقد تقديم الخدمات</h3>
+              <p>
+                اتفاق يحدد الخدمة المطلوبة ونطاق تنفيذها والمقابل المالي بين
+                مقدم الخدمة والعميل.
+              </p>
+              <div class="card-details">
+                <strong>أهم البنود:</strong>
+                <ul>
+                  <li>وصف الخدمة ونطاقها.</li>
+                  <li>مدة التنفيذ والتسليم.</li>
+                  <li>المقابل المالي.</li>
+                  <li>ضمان جودة الخدمة.</li>
+                </ul>
+              </div>
+              <button class="details-btn" data-contract="service">
+                عرض التفاصيل ←
+              </button>
+            </article>
+
+            <article
+              class="contract-card"
+              data-category="business"
+              data-search="عقد شراكة شركاء مشروع استثمار"
+            >
+              <div class="card-icon">🤝</div>
+              <span class="card-category">العقود التجارية</span>
+              <h3>عقد الشراكة</h3>
+              <p>
+                اتفاق يوضح علاقة الشركاء ومساهماتهم وآلية توزيع الأرباح
+                والخسائر.
+              </p>
+              <div class="card-details">
+                <strong>أهم البنود:</strong>
+                <ul>
+                  <li>حصة كل شريك.</li>
+                  <li>الإدارة واتخاذ القرارات.</li>
+                  <li>توزيع الأرباح والخسائر.</li>
+                  <li>انسحاب الشركاء.</li>
+                </ul>
+              </div>
+              <button class="details-btn" data-contract="partnership">
+                عرض التفاصيل ←
+              </button>
+            </article>
+
+            <article
+              class="contract-card"
+              data-category="business"
+              data-search="عقد بيع شراء منتجات بضائع"
+            >
+              <div class="card-icon">🛒</div>
+              <span class="card-category">العقود التجارية</span>
+              <h3>عقد البيع</h3>
+              <p>
+                اتفاق يلتزم بموجبه البائع بنقل ملكية شيء إلى المشتري مقابل ثمن
+                محدد.
+              </p>
+              <div class="card-details">
+                <strong>أهم البنود:</strong>
+                <ul>
+                  <li>وصف المبيع ومواصفاته.</li>
+                  <li>الثمن وطريقة السداد.</li>
+                  <li>التسليم والاستلام.</li>
+                  <li>الضمان والعيوب.</li>
+                </ul>
+              </div>
+              <button class="details-btn" data-contract="sale">
+                عرض التفاصيل ←
+              </button>
+            </article>
+          </div>
+
+          <div class="no-results" id="noResults" hidden>
+            <span>🔍</span>
+            <h3>لم نعثر على نتائج</h3>
+            <p>جرّب البحث باستخدام كلمة أخرى.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="guide-cta">
+        <div class="container">
+          <span>⚖</span>
+          <h2>هل لديك عقد وتريد فهم بنوده؟</h2>
+          <p>
+            ارفع عقدك إلى صادق واحصل على مراجعة توضيحية تساعدك على فهم الحقوق
+            والالتزامات.
+          </p>
+          <a href="analysis.html">ابدأ مراجعة عقدك ←</a>
+        </div>
+      </section>
+
+      <!-- Contract Details Modal -->
+      <div class="modal-overlay" id="contractModal" hidden>
+        <div
+          class="modal-box"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="modalTitle"
+        >
+          <button class="modal-close" id="closeModal" aria-label="إغلاق">
+            ×
+          </button>
+          <span class="modal-icon" id="modalIcon">📄</span>
+          <span class="card-category" id="modalCategory"></span>
+          <h2 id="modalTitle"></h2>
+          <p id="modalDescription"></p>
+
+          <h3>أهم البنود التي يجب مراجعتها</h3>
+          <ul id="modalPoints"></ul>
+
+          <div class="modal-note">
+            هذه معلومات توعوية عامة، وقد تختلف المتطلبات بحسب نوع العقد والأنظمة
+            المنطبقة عليه.
+          </div>
+
+          <a href="analysis.html" class="modal-action">راجع عقدك مع صادق ←</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo footer-logo">
+            <span class="logo-icon">⚖</span>
+            <span>صادق <span class="logo-en">SADIQ</span></span>
+          </a>
+          <p>
+            منصة ذكية لتوضيح العقود ومساعدة المستخدم على فهم حقوقه والتزاماته.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3>روابط سريعة</h3>
+          <a href="index.html">الرئيسية</a>
+          <a href="analysis.html">راجع عقدك</a>
+          <a href="about.html">عن صادق</a>
+        </div>
+        <div class="footer-links">
+          <h3>المساعدة</h3>
+          <a href="faq.html">الأسئلة الشائعة</a>
+          <a href="contact.html">تواصل معنا</a>
+          <a href="glossary.html">قاموس المصطلحات</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>جميع الحقوق محفوظة © <span id="currentYear"></span> صادق SADIQ</p>
+        <p>منصة توعوية وليست بديلاً عن الاستشارة القانونية.</p>
+      </div>
+    </footer>
+
+    <script src="js/contracts.js"></script>
+  </body>
+</html>

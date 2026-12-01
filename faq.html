@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الأسئلة الشائعة | صادق SADIQ</title>
+    <link rel="stylesheet" href="css/faq.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo"
+          ><span class="logo-icon">⚖</span
+          ><span>صادق <span class="logo-en">SADIQ</span></span></a
+        >
+        <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
+          ☰
+        </button>
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">الرئيسية</a>
+          <a href="contracts.html">دليل العقود</a>
+          <a href="analysis.html">راجع عقدك</a>
+          <a href="about.html">عن صادق</a>
+          <a href="contact.html">تواصل معنا</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">نساعدك على معرفة المزيد</span>
+          <h1>الأسئلة الشائعة</h1>
+          <p>إجابات عن أبرز الأسئلة المتعلقة بمنصة صادق وخدماتها.</p>
+          <div class="breadcrumb">
+            <a href="index.html">الرئيسية</a>
+            <span>/</span>
+            <span>الأسئلة الشائعة</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq-section">
+        <div class="container">
+          <div class="faq-intro">
+            <h2>كيف يمكننا مساعدتك؟</h2>
+            <p>ابحث عن سؤالك أو اختر أحد التصنيفات التالية.</p>
+          </div>
+
+          <div class="faq-search">
+            <span>⌕</span>
+            <input type="search" id="faqSearch" placeholder="ابحث عن سؤال..." />
+          </div>
+
+          <div class="faq-filters">
+            <button class="filter-btn active" data-category="all">
+              جميع الأسئلة
+            </button>
+            <button class="filter-btn" data-category="platform">
+              عن المنصة
+            </button>
+            <button class="filter-btn" data-category="analysis">
+              تحليل العقود
+            </button>
+            <button class="filter-btn" data-category="privacy">الخصوصية</button>
+            <button class="filter-btn" data-category="results">النتائج</button>
+          </div>
+
+          <div class="faq-list" id="faqList">
+            <article class="faq-item" data-category="platform">
+              <button class="faq-question" aria-expanded="false">
+                <span>ما هي منصة صادق؟</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  صادق منصة رقمية توعوية تهدف إلى مساعدة المستخدم على فهم العقود
+                  وبنودها وحقوقه والتزاماته من خلال تقنيات تحليل النصوص والذكاء
+                  الاصطناعي.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-category="platform">
+              <button class="faq-question" aria-expanded="false">
+                <span>هل أحتاج إلى إنشاء حساب لاستخدام المنصة؟</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  لا يتطلب استخدام الواجهات الأساسية إنشاء حساب. يمكنك الانتقال
+                  إلى صفحة مراجعة العقد وإضافة المستند مباشرة.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-category="analysis">
+              <button class="faq-question" aria-expanded="false">
+                <span>كيف يمكنني تحليل عقدي؟</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  انتقل إلى صفحة راجع عقدك، ثم اختر طريقة رفع المستند، وحدد نوع
+                  العقد، واستكمل الموافقة المطلوبة، ثم ابدأ التحليل عند توفر
+                  خدمة التحليل.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-category="analysis">
+              <button class="faq-question" aria-expanded="false">
+                <span>ما صيغ الملفات التي تدعمها المنصة؟</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  تدعم واجهة رفع الملفات PDF والصور بصيغ JPG وPNG وWEBP. وقد
+                  تعتمد معالجة بعض الملفات على إمكانات الخدمة الخلفية التي سيتم
+                  ربطها بالمنصة.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-category="analysis">
+              <button class="faq-question" aria-expanded="false">
+                <span>هل يمكن رفع أكثر من صفحة للعقد؟</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  نعم، تتيح الواجهة إضافة ملفات متعددة ومعاينتها قبل بدء
+                  التحليل.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-category="analysis">
+              <button class="faq-question" aria-expanded="false">
+                <span>هل يمكن تصوير العقد مباشرة؟</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  نعم، يمكنك استخدام خيار الكاميرا في الأجهزة والمتصفحات التي
+                  تدعم التقاط الصور من خلالها.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-category="results">
+              <button class="faq-question" aria-expanded="false">
+                <span>ما المعلومات التي تظهر في تقرير التحليل؟</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  يتضمن التصميم ملخص العقد والحقوق والالتزامات والشروط الجزائية
+                  والثغرات والنواقص والالتزامات المالية ومدة العقد والإنهاء
+                  ومسؤوليات الأطراف والمراجعة النظامية والتوصيات.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-category="results">
+              <button class="faq-question" aria-expanded="false">
+                <span>هل نتائج صادق تعتبر استشارة قانونية؟</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  لا. تهدف المنصة إلى التوعية وتوضيح محتويات العقد، ولا تحل محل
+                  استشارة محامٍ مختص أو رأي قانوني ملزم.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-category="privacy">
+              <button class="faq-question" aria-expanded="false">
+                <span>كيف تتعامل المنصة مع المستندات المرفوعة؟</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  تتطلب حماية المستندات تحديد آلية آمنة لمعالجتها وتخزينها
+                  وحذفها عند ربط الخادم. لا ينبغي اعتبار المعاينة المحلية وحدها
+                  دليلاً على وجود تخزين آمن أو إرسال للمستندات.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-category="privacy">
+              <button class="faq-question" aria-expanded="false">
+                <span>هل يجب رفع عقد يحتوي على معلومات شخصية؟</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  لا ترفع إلا المستندات التي تملك صلاحية مشاركتها. ويُفضّل إخفاء
+                  المعلومات الشخصية غير الضرورية قبل رفع المستند متى أمكن.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item" data-category="results">
+              <button class="faq-question" aria-expanded="false">
+                <span>هل يمكن طباعة تقرير التحليل؟</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  نعم، تحتوي صفحة النتائج على خيار طباعة التقرير من خلال
+                  المتصفح.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="no-results" id="noResults" hidden>
+            <span>🔍</span>
+            <h3>لم نعثر على إجابة مطابقة</h3>
+            <p>حاول استخدام كلمات بحث أخرى أو تواصل معنا.</p>
+            <a href="contact.html">تواصل معنا</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq-cta">
+        <div class="container">
+          <h2>لم تجد إجابة لسؤالك؟</h2>
+          <p>يسعدنا استقبال استفساراتك ومساعدتك.</p>
+          <a href="contact.html">تواصل معنا ←</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo footer-logo"
+            ><span class="logo-icon">⚖</span
+            ><span>صادق <span class="logo-en">SADIQ</span></span></a
+          >
+          <p>
+            منصة ذكية لتوضيح العقود ومساعدة المستخدم على فهم حقوقه والتزاماته.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3>روابط سريعة</h3>
+          <a href="index.html">الرئيسية</a>
+          <a href="contracts.html">دليل العقود</a>
+          <a href="analysis.html">راجع عقدك</a>
+        </div>
+        <div class="footer-links">
+          <h3>المساعدة</h3>
+          <a href="contact.html">تواصل معنا</a>
+          <a href="about.html">عن صادق</a>
+          <a href="glossary.html">قاموس المصطلحات</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>جميع الحقوق محفوظة © <span id="currentYear"></span> صادق SADIQ</p>
+        <p>منصة توعوية وليست بديلاً عن الاستشارة القانونية.</p>
+      </div>
+    </footer>
+
+    <script src="js/faq.js"></script>
+  </body>
+</html>

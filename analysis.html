@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>راجع عقدك | صادق SADIQ</title>
+
+    <meta
+      name="description"
+      content="ارفع عقدك إلى منصة صادق واستعد لفهم بنوده والتزاماته."
+    />
+
+    <link rel="stylesheet" href="css/analysis.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">⚖</span>
+          <span>صادق <span class="logo-en">SADIQ</span></span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html">الرئيسية</a>
+          <a href="contracts.html">دليل العقود</a>
+          <a href="analysis.html" class="active">راجع عقدك</a>
+          <a href="about.html">عن صادق</a>
+          <a href="contact.html">تواصل معنا</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page Heading -->
+    <main>
+      <section class="page-heading">
+        <div class="container">
+          <span class="heading-label">مراجعة ذكية للعقود</span>
+
+          <h1>راجع عقدك مع صادق</h1>
+
+          <p>
+            ارفع عقدك ودع صادق يساعدك على فهم البنود والحقوق والالتزامات قبل
+            التوقيع.
+          </p>
+
+          <div class="breadcrumb">
+            <a href="index.html">الرئيسية</a>
+            <span>/</span>
+            <span>تحليل العقد</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Analysis Section -->
+      <section class="analysis-section">
+        <div class="container analysis-container">
+          <div class="analysis-intro">
+            <div class="intro-icon">📄</div>
+
+            <div>
+              <h2>ابدأ بإضافة عقدك</h2>
+
+              <p>
+                اختر الطريقة المناسبة لإضافة المستند، ويمكنك رفع أكثر من صورة
+                إذا كان العقد متعدد الصفحات.
+              </p>
+            </div>
+          </div>
+
+          <!-- Upload Methods -->
+          <div class="upload-card">
+            <div class="card-heading">
+              <h3>طريقة إضافة العقد</h3>
+
+              <span class="required-label">مطلوب</span>
+            </div>
+
+            <div class="upload-options">
+              <!-- PDF Upload -->
+              <label for="pdfInput" class="upload-option">
+                <span class="upload-icon">📁</span>
+
+                <strong>رفع ملف PDF</strong>
+
+                <small>من ملفات جهازك</small>
+              </label>
+
+              <!-- Camera Upload -->
+              <button type="button" class="upload-option" id="cameraButton">
+                <span class="upload-icon">📷</span>
+
+                <strong>فتح الكاميرا</strong>
+
+                <small>تصوير صفحات العقد</small>
+              </button>
+
+              <!-- Image Upload -->
+              <label for="imageInput" class="upload-option">
+                <span class="upload-icon">🖼️</span>
+
+                <strong>اختيار صورة</strong>
+
+                <small>من الصور المحفوظة</small>
+              </label>
+            </div>
+
+            <!-- Hidden File Inputs -->
+            <input
+              type="file"
+              id="pdfInput"
+              accept=".pdf,application/pdf"
+              multiple
+              hidden
+            />
+
+            <input
+              type="file"
+              id="imageInput"
+              accept="image/*"
+              multiple
+              hidden
+            />
+
+            <input
+              type="file"
+              id="cameraInput"
+              accept="image/*"
+              capture="environment"
+              multiple
+              hidden
+            />
+
+            <div class="upload-info">
+              <span>ⓘ</span>
+
+              <p>
+                الصيغ المدعومة: PDF و JPG و PNG و WEBP. يمكنك إضافة عدة صفحات
+                للعقد.
+              </p>
+            </div>
+          </div>
+
+          <!-- Preview Section -->
+          <div class="preview-card">
+            <div class="preview-heading">
+              <div>
+                <h3>معاينة المستند</h3>
+
+                <p>راجع الملفات المضافة قبل بدء التحليل.</p>
+              </div>
+
+              <span class="file-count" id="fileCount"> 0 ملفات </span>
+            </div>
+
+            <div class="empty-state" id="emptyState">
+              <div class="empty-icon">📄</div>
+
+              <h4>لم تتم إضافة أي مستند بعد</h4>
+
+              <p>ارفع ملف PDF أو أضف صور صفحات العقد لتظهر هنا.</p>
+            </div>
+
+            <div class="preview-list" id="previewList"></div>
+
+            <button type="button" class="clear-button" id="clearFiles" hidden>
+              حذف جميع الملفات
+            </button>
+          </div>
+
+          <!-- Contract Information -->
+          <div class="contract-card">
+            <div class="card-heading">
+              <h3>معلومات العقد</h3>
+
+              <span class="optional-label">خطوة مهمة</span>
+            </div>
+
+            <label for="contractType" class="field-label">
+              ما نوع العقد؟
+            </label>
+
+            <select id="contractType" class="contract-select">
+              <option value="">اختر نوع العقد</option>
+
+              <option value="إيجار">عقد إيجار</option>
+
+              <option value="عمل">عقد عمل</option>
+
+              <option value="تجاري">عقد تجاري</option>
+
+              <option value="خدمات">عقد خدمات</option>
+
+              <option value="أخرى">أخرى</option>
+            </select>
+
+            <div class="other-type" id="otherTypeContainer" hidden>
+              <label for="otherType" class="field-label">
+                اكتب نوع العقد
+              </label>
+
+              <input
+                type="text"
+                id="otherType"
+                class="contract-input"
+                placeholder="مثال: عقد شراكة"
+              />
+            </div>
+
+            <div class="privacy-notice">
+              <span class="privacy-icon">🔒</span>
+
+              <div>
+                <strong>خصوصيتك مهمة لنا</strong>
+
+                <p>
+                  لا ترفع مستندات لا تملك صلاحية مشاركتها. سنوضح لك كيفية معالجة
+                  ملفاتك وحمايتها قبل إرسالها إلى خدمة التحليل.
+                </p>
+              </div>
+            </div>
+
+            <label class="consent-label">
+              <input type="checkbox" id="privacyConsent" />
+
+              <span>
+                أوافق على معالجة المستندات التي أرفعها وفق سياسة الخصوصية وشروط
+                الاستخدام.
+              </span>
+            </label>
+
+            <button type="button" class="analyze-button" id="analyzeButton">
+              <span>⚖</span>
+
+              ابدأ تحليل العقد
+
+              <span>←</span>
+            </button>
+
+            <p class="disclaimer">
+              نتائج صادق توضيحية وتوعوية، ولا تغني عن استشارة محامٍ مختص.
+            </p>
+
+            <div
+              class="status-message"
+              id="statusMessage"
+              role="status"
+              aria-live="polite"
+            ></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo footer-logo">
+            <span class="logo-icon">⚖</span>
+            <span>صادق <span class="logo-en">SADIQ</span></span>
+          </a>
+
+          <p>
+            منصة ذكية لتوضيح العقود ومساعدة المستخدم على فهم حقوقه والتزاماته.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3>روابط سريعة</h3>
+
+          <a href="index.html">الرئيسية</a>
+          <a href="contracts.html">دليل العقود</a>
+          <a href="analysis.html">راجع عقدك</a>
+        </div>
+
+        <div class="footer-links">
+          <h3>المساعدة</h3>
+
+          <a href="faq.html">الأسئلة الشائعة</a>
+          <a href="contact.html">تواصل معنا</a>
+          <a href="about.html">عن صادق</a>
+          <a href="glossary.html">قاموس المصطلحات</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          جميع الحقوق محفوظة ©
+          <span id="currentYear"></span>
+          صادق SADIQ
+        </p>
+
+        <p>منصة توعوية وليست بديلاً عن الاستشارة القانونية.</p>
+      </div>
+    </footer>
+
+    <script src="js/analysis.js"></script>
+    <script src="js/backend-connection.js"></script>
+  </body>
+</html>
