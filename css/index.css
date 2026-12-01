@@ -1632,10 +1632,10 @@ button {
   margin-right: 3px;
 }
 
+
 /* Navbar Links Adjustment */
 
 .nav-links {
-  display: flex;
   align-items: center;
   gap: 22px;
 }
@@ -1645,6 +1645,7 @@ button {
     gap: 13px;
   }
 }
+
 
 @media (max-width: 768px) {
   .logo-image {
